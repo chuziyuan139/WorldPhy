@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://chuziyuan139.github.io/WorldPhy/"><img alt="WorldPhy project page" src="https://img.shields.io/badge/Project-Website-195841?style=for-the-badge"></a>
-  <a href="https://arxiv.org/abs/2611.34130v2"><img alt="Paper on arXiv" src="https://img.shields.io/badge/Paper-arXiv-B31B1B?style=for-the-badge&amp;logo=arxiv&amp;logoColor=white"></a>
+  <a href="https://arxiv.org/abs/2611.34130"><img alt="Paper on arXiv" src="https://img.shields.io/badge/Paper-arXiv-B31B1B?style=for-the-badge&amp;logo=arxiv&amp;logoColor=white"></a>
   <a href="https://huggingface.co/pandabear139/WorldPhyReward"><img alt="WorldPhyReward model on Hugging Face" src="https://img.shields.io/badge/Model-Hugging%20Face-FFD21E?style=for-the-badge&amp;logo=huggingface&amp;logoColor=FFD21E"></a>
   <a href="https://huggingface.co/datasets/pandabear139/WorldPhy"><img alt="WorldPhy dataset on Hugging Face" src="https://img.shields.io/badge/Dataset-Hugging%20Face-286887?style=for-the-badge&amp;logo=huggingface&amp;logoColor=FFD21E"></a>
 </p>
@@ -101,7 +101,7 @@ Inference uses the fixed prompt, 5 fps sampling with up to 128 frames, 640×480 
 
 The [Apache License 2.0](LICENSE) applies only to the original evaluation and inference code in `evaluation/evaluate.py` and `worldphyreward/inference/score.py` and the project website source in `docs/index.html`, `docs/style.css`, and `docs/site.js`.
 
-Benchmark inputs, evaluation results, and website data and media (`task/`, `evaluation/overall.csv`, `docs/data/`, and `docs/assets/`) are subject to the applicable rights and source terms. The paper's [benchmark construction section](https://arxiv.org/html/2611.34130v1#S3.SS1.SSS1) describes the source datasets. The WorldPhyReward checkpoint is distributed separately under its [model license](https://huggingface.co/pandabear139/WorldPhyReward/blob/main/LICENSE).
+Benchmark inputs, evaluation results, and website data and media (`task/`, `evaluation/overall.csv`, `docs/data/`, and `docs/assets/`) are subject to the applicable rights and source terms. The paper's [benchmark construction section](https://arxiv.org/html/2611.34130#S3.SS1.SSS1) describes the source datasets. The WorldPhyReward checkpoint is distributed separately under its [model license](https://huggingface.co/pandabear139/WorldPhyReward/blob/main/LICENSE).
 
 ## Citation
 
@@ -113,6 +113,6 @@ Benchmark inputs, evaluation results, and website data and media (`task/`, `eval
   eprint        = {2611.34130},
   archivePrefix = {arXiv},
   primaryClass  = {cs.RO},
-  url           = {https://arxiv.org/abs/2611.34130v2}
+  url           = {https://arxiv.org/abs/2611.34130}
 }
 ```
